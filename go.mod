@@ -3,8 +3,8 @@ module github.com/andreyvit/mvp
 go 1.27.0
 
 require (
-	github.com/andreyvit/edb v0.4.20
-	github.com/andreyvit/evm v0.1.0
+	github.com/andreyvit/edb v0.4.24
+	github.com/andreyvit/evm v0.2.3
 	github.com/andreyvit/httpform v0.1.8
 	github.com/andreyvit/httpserver v0.0.0-20230318205843-f3fda2b554b5
 	github.com/andreyvit/jsondiff v1.1.0

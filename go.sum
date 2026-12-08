@@ -1,7 +1,7 @@
-github.com/andreyvit/edb v0.4.20 h1:BIKGYHknGtsc+vWI8KXh2BS7/YCqtdCOSxm2nLhsa1s=
-github.com/andreyvit/edb v0.4.20/go.mod h1:rKlmQK1E629myrEy78JfR715J9XqdDvTMoAxWjcuXDQ=
-github.com/andreyvit/evm v0.1.0 h1:TblUv3cJuDBDT8ZVzTBUeK0j215Qqk9cSIWP6PCr8M0=
-github.com/andreyvit/evm v0.1.0/go.mod h1:QYyMyGpUFf7RqDFCcjFj0qnTqd2Obuje91Jfiqx3uAM=
+github.com/andreyvit/edb v0.4.24 h1:w8jH3qMoODNsyho8vzz5ok26O3eIaSuHeg53KJVdqDw=
+github.com/andreyvit/edb v0.4.24/go.mod h1:sRRxQ/hgI1TmAj2h5K1uwigEbAsFmGIvnRHi5GMhVus=
+github.com/andreyvit/evm v0.2.3 h1:8l4c95bj52qQzqtW4Y7waStUoVchX1Z3HaiTx6rK+xk=
+github.com/andreyvit/evm v0.2.3/go.mod h1:QYyMyGpUFf7RqDFCcjFj0qnTqd2Obuje91Jfiqx3uAM=
 github.com/andreyvit/httpform v0.1.8 h1:1jUTIBAct5eEABl04HTlntx0k0I0dTO6IPIo/p80lmw=
 github.com/andreyvit/httpform v0.1.8/go.mod h1:wQSm2DISwNRAOpsS73VRxyIBT9ZCW0t355OM3bFekMU=
 github.com/andreyvit/httpserver v0.0.0-20230318205843-f3fda2b554b5 h1:0ZOOtzyfCmLo7uC4L5T0RQz1KfnO1CgloBiyVzpYP7Y=
