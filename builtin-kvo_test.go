@@ -20,8 +20,8 @@ func TestJobRecordIndexing(t *testing.T) {
 	}
 	defer db.Close()
 	now := time.Date(2026, time.June, 12, 12, 0, 0, 123456789, time.UTC)
-	projection := kvo.Project(reflect.TypeFor[mvpjobs.Job](), jobModel, nil)
-	if !projection.DirectMessagePack() {
+	binding := kvo.Bind(reflect.TypeFor[mvpjobs.Job](), jobModel)
+	if !binding.DirectMessagePack() {
 		t.Fatal("job indexing requires a decoded row")
 	}
 	db.Write(edb.TxMetadata{}, func(tx *edb.Tx) {

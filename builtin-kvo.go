@@ -33,6 +33,7 @@ var jobModel = func() *kvo.Model {
 		return values.Int(int64(status))
 	})
 	model := kvo.NewModel(builtinModels, kvo.NewEntityType(builtinModels, "Job"), func(b *kvo.ModelBuilder) {
+		b.Partial()
 		b.Prop(jobKind)
 		b.Prop(jobName)
 		b.Prop(jobStatus)
@@ -49,6 +50,7 @@ var migrationName = kvo.NewStringProp[string](builtinModels, 6, "migration:name"
 var migrationTime = kvo.NewTimeProp(builtinModels, 7, "migration:execution_time")
 var migrationDuration = kvo.NewSignedProp[time.Duration](builtinModels, 8, "migration:execution_duration", kvo.TInt64)
 var migrationModel = kvo.NewModel(builtinModels, kvo.NewEntityType(builtinModels, "MigrationRecord", reflect.TypeFor[mvpm.MigrationRecord]()), func(b *kvo.ModelBuilder) {
+	b.Partial()
 	b.Prop(migrationName)
 	b.Prop(migrationTime)
 	b.Prop(migrationDuration)

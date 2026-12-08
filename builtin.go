@@ -22,6 +22,7 @@ var (
 	}
 
 	jobsTable = edb.DefineTable(builtinDBSchema, "jobs", jobModel, func(b *edb.TableBuilder[mvpjobs.JobID]) {
+		b.SetStorageFormat(edb.MsgPack)
 		b.SetSchemaVersion(2)
 
 		jobsByKind = b.AddIndex("by_kind", edbindexing.ByField(jobKind))
@@ -47,5 +48,6 @@ var (
 	runningJobsByStartTime *edb.Index[time.Time]
 
 	migrationsTable = edb.DefineTable(builtinDBSchema, "migrations", migrationModel, func(b *edb.TableBuilder[mvpm.MigrationID]) {
+		b.SetStorageFormat(edb.MsgPack)
 	})
 )
